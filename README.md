@@ -18,17 +18,26 @@
 Website 🚀 <a href="https://contributte.org">contributte.org</a> | Contact 👨🏻‍💻 <a href="https://f3l1x.io">f3l1x.io</a> | Twitter 🐦 <a href="https://twitter.com/contributte">@contributte</a>
 </p>
 
-## Usage
+Enhanced code checker based on [nette/code-checker](https://github.com/nette/code-checker), optimized for Contributte coding standards.
+
+## Versions
+
+| State       | Version | Branch   | Nette  | PHP     |
+|-------------|---------|----------|--------|---------|
+| dev         | `^0.3`  | `master` | `4.0+` | `>=8.2` |
+| stable      | `^0.2`  | `master` | `3.1+` | `>=8.1` |
+
+## Installation
 
 To install latest version of `contributte/code-checker` use [Composer](https://getcomposer.org).
 
-```
+```bash
 composer require contributte/code-checker
 ```
 
-## Documentation
+## Usage
 
-Run checker
+To run checker, use `vendor/bin/checker` command.
 
 ```bash
 vendor/bin/checker [options]
@@ -40,12 +49,9 @@ Options:
     --no-progress         Do not show progress dots
 ```
 
-## Versions
+Additional checkers:
 
-| State       | Version | Branch   | Nette  | PHP     |
-|-------------|---------|----------|--------|---------|
-| dev         | `^0.3`  | `master` | `4.0+` | `>=8.1` |
-| stable      | `^0.2`  | `master` | `3.1+` | `>=8.1` |
+- check combination of tabs and spaces in one file
 
 ## Development
 
